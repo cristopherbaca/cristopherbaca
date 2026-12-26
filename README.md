@@ -1,6 +1,6 @@
 # Hi there, I'm Cristopher Baca 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=500&color=2F81F7&width=600&lines=Engineering+Computer+Science+Undergraduate+student;Multidisciplinary+Project+Leader;Mathematician;Python+fan" alt="Engineering Computer Science Undergraduate student | Multidisciplinary Project Leader | Mathematician | Python fan" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&width=600&lines=Engineering+Computer+Science+Undergraduate+student;Multidisciplinary+Project+Leader;Mathematician;Python+fan" alt="Engineering Computer Science Undergraduate student | Multidisciplinary Project Leader | Mathematician | Python fan" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" alt="" width="100%" />
 
