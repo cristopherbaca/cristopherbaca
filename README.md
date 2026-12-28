@@ -1,4 +1,6 @@
-# Hi there, I'm Cristopher Baca 👋 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&width=600&lines=Engineering+Computer+Science+student;Multidisciplinary+Project+Leader;Mathematician;Into+Agentic+engineering" alt="Engineering Computer Science student | Multidisciplinary Project Leader | Mathematician | Into Agentic engineering" />
+# Hi there, I'm Cristopher Baca 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&width=600&lines=Engineering+Computer+Science+student;Into+Agentic+engineering;Multidisciplinary+Project+Leader;Mathematician" alt="Engineering Computer Science student | Into Agentic engineering | Multidisciplinary Project Leader | Mathematician" />
 
 I believe everyone has an incredible capacity to **learn, create, and build something meaningful**. But potential alone isn't always enough. Access to the right tools, guidance, and opportunities can turn that potential into real growth.
 
