@@ -1,11 +1,13 @@
 # Hi there, I'm Cristopher Baca 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&width=600&lines=Engineering+Computer+Science+student;Into+Agentic+engineering;Multidisciplinary+Project+Leader;Mathematician" alt="Engineering Computer Science student | Into Agentic engineering | Multidisciplinary Project Leader | Mathematician" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&width=600&lines=Computer+Science+Engineering+student;Exploring+Agentic+Engineering;Project+and+Community+Leader;Mathematics+Enthusiast" alt="Computer Science Engineering student | Exploring Agentic Engineering | Project and Community Leader | Mathematics Enthusiast" />
 
-I believe everyone has an incredible capacity to **learn, create, and build something meaningful**. But potential alone isn't always enough. Access to the right tools, guidance, and opportunities can turn that potential into real growth.
+I'm passionate about **engineering, mathematics, and bringing ideas to life through interesting projects.** I enjoy leading teams, building communities, and bringing people together around shared goals.
 
-That's what drives me. I'm studying Computer Science, and I want to use technology to make education more accessible, open doors, and empower people to shape their own paths.
+I'm particularly interested in exploring the intersection of **Computer Science and Educational Sciences**, investigating how technology, AI, and computational thinking can advance our understanding of learning and transform education.
 
-### Let's connect
+I believe the most meaningful achievements are rarely accomplished alone. They emerge when people with different perspectives and abilities work together toward something greater.
 
-If you're working on **education, technology, or ways to empower people**, I'd love to connect, exchange ideas, and learn from you.
+### Let's Connect
+
+Always open to interesting projects, exchanging ideas, and collaborating with people who want to build something meaningful.
