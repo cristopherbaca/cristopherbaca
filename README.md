@@ -10,4 +10,4 @@ I believe the most meaningful achievements are rarely accomplished alone. They e
 
 ### Let's Connect
 
-Always open to interesting projects, exchanging ideas, and collaborating with people who want to build something meaningful.
+Always open to interesting projects, exchanging ideas, and collaborating with people who want to build something meaningful or if you want to empower people.
